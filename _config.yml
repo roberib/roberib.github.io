@@ -54,6 +54,16 @@ apps:
     tagline: Transportador, nivel y regla
     tagline_en: Protractor, clinometer, ruler
     legal: https://roberib.github.io/legal/diedro/
+  fruitalcambat:
+    name: "Fruital CAMbat: Sé un Ninja"
+    name_en: "Fruital CAMbat: Be a Ninja"
+    id: "6842878575"
+    url: https://apps.apple.com/app/id6842878575
+    page: /fruitalcambat/
+    icon: /assets/img/fruitalcambat/icon.png
+    tagline: Cortar fruta con tu cámara
+    tagline_en: Slice fruit with your camera
+    legal: https://roberib.github.io/legal/fruitalcambat/
 
 exclude:
   - README.md
